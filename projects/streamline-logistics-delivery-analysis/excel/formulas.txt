@@ -1,0 +1,38 @@
+Streamline Logistics Delivery Performance Analysis
+Excel formula examples transcribed from the Notion project.
+
+Delivery city:
+=RIGHT(data[@[Delivery Address]],5)
+
+Order year:
+=TEXT(data[@[Order Timestamp]],"YYYY")
+
+Order month:
+=TEXT(data[@[Order Timestamp]],"MMM")
+
+Order day:
+=TEXT(data[@[Order Timestamp]],"DD")
+
+Order hour:
+=TEXT(data[@[Order Timestamp]],"HH")
+
+Backlogged orders:
+=COUNTIF('Delivery data'!I:I,"In Progress")
+
+Average delay:
+=AVERAGE('Delivery data'!N:N)
+
+Average delay by zone:
+=AVERAGEIF('Delivery data'!$Q:$Q,B10,'Delivery data'!$N:$N)
+
+Feedback count:
+=COUNTIF('Delivery data'!$O:$O,B30)
+
+Orders by allocation rule:
+=COUNTIF('Delivery data'!$R:$R,B50)
+
+Average delay by feedback:
+=AVERAGEIF('Delivery data'!$O:$O,B11,'Delivery data'!$N:$N)
+
+Note: The original Excel workbook, data, PivotTables and dashboard are not
+included in this formula reference.
