@@ -1,0 +1,35 @@
+VendBridge App Performance Dashboard
+Tableau calculated field examples transcribed from the Notion project.
+
+Current-month installs:
+IF [Month] = [Months Parameter] THEN [Total App Installs] END
+
+Previous-month installs:
+IF [Month] = [Months Parameter] - 1 THEN [Total App Installs] END
+
+Month-over-month installs:
+(SUM([CM Installs]) - SUM([PM Installs])) / SUM([PM Installs])
+
+Current-month sign-up rate:
+SUM([CM User Signups]) / SUM([CM Installs])
+
+Current-month churn rate:
+SUM([CM Uninstalls]) / SUM([CM User Signups])
+
+Selected overview measure:
+CASE [Select Overview Measure]
+    WHEN 1 THEN SUM([Total App Installs])
+    WHEN 2 THEN SUM([User Sign Ups])
+    WHEN 3 THEN SUM([Number of App Crashes])
+    WHEN 4 THEN SUM([Uninstalls])
+END
+
+Selected engagement measure:
+CASE [Select Engagement Measure]
+    WHEN 1 THEN AVG([CM DAU])
+    WHEN 2 THEN SUM([CM Transactions])
+END
+
+Note: The original workbook uses additional current-month, previous-month and
+month-over-month fields for sign-ups, uninstalls, crashes, DAU, transactions
+and average time spent. These examples are not a substitute for the workbook.
