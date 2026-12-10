@@ -1,0 +1,27 @@
+-- Coffee Shop Sales Analysis
+-- DAX formulas transcribed from the Notion project documentation.
+-- Confirm the model table/column names against the original PBIX before use.
+
+-- Calculated column
+Revenue = Sales[transaction_qty] * Sales[unit_price]
+
+-- Measures
+Total Revenue = SUM(Sales[Revenue])
+
+Total Transactions = DISTINCTCOUNT(Sales[transaction_id])
+
+Total Sales Volume = SUM(Sales[transaction_qty])
+
+Average Transaction Value =
+DIVIDE([Total Revenue], [Total Transactions])
+
+Average Units per Transaction =
+DIVIDE([Total Sales Volume], [Total Transactions])
+
+Revenue Contribution % =
+DIVIDE(
+    [Total Revenue],
+    CALCULATE([Total Revenue], ALL(Sales[product_category]))
+)
+
+Distinct Products = DISTINCTCOUNT(Sales[product_detail])
