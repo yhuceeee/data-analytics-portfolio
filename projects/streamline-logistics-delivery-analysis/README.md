@@ -4,6 +4,10 @@
 **Tools:** Microsoft Excel (formulas, PivotTables, PivotCharts, slicers and dashboard design)  
 **Skills:** Data preparation, descriptive analysis, root-cause analysis, KPI design, dashboard development and business recommendations.
 
+## Dashboard
+
+![Delivery Performance Dashboard](images/delivery-performance-dashboard.png)
+
 ## Business Problem
 
 Streamline Logistics was experiencing a growing backlog of undelivered orders and recurring delivery delays. Management needed to understand the size of the backlog, where delays originated and whether delays were affecting customer satisfaction, so it could take targeted action.
@@ -79,9 +83,6 @@ Streamline Logistics was experiencing a growing backlog of undelivered orders an
 
 ## Deliverables
 
-- Cleaned and structured Excel delivery dataset.
-- Preliminary and deep-dive analysis sheets.
-- Interactive Excel dashboard.
-- [PowerPoint: Insights and Recommendations](#) — original presentation was attached in Notion and is not yet included as a GitHub download.
-
-*The original dataset and dashboard screenshot were attached to the Notion project. Add the source workbook and presentation files to this folder when exporting the original deliverables.*
+- [Excel workbook](files/Streamline_Logistics_Excel_Project.xlsx) with the cleaned delivery dataset, preliminary and deep-dive analysis sheets, and the interactive dashboard
+- [Excel formulas used](excel/formulas.txt)
+- [PowerPoint: Insights and Recommendations](files/Streamline_Logistics_Insights_and_Recommendations.pptx)

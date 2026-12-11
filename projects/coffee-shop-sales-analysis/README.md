@@ -4,6 +4,20 @@
 **Tools:** Power BI, Power Query, DAX, PowerPoint  
 **Skills:** Exploratory data analysis, KPI design, dashboard development, data storytelling and business recommendations.
 
+## Dashboard
+
+**Executive Overview**
+
+![Executive Overview](images/executive-overview.png)
+
+**Sales, Product and Store Performance**
+
+![Sales, Product and Store Performance](images/sales-product-store-performance.png)
+
+**Time and Customer Purchasing Analysis**
+
+![Time and Customer Purchasing Analysis](images/time-customer-purchasing-analysis.png)
+
 ## Business Problem
 
 A coffee shop chain with three store locations needed a clearer picture of its sales drivers: when demand is strongest, which products and stores perform best, and where there are opportunities to improve revenue and product mix.
@@ -93,7 +107,6 @@ Distinct Products = DISTINCTCOUNT(Sales[product_detail])
 
 ## Deliverables
 
-- [Three-page interactive Power BI dashboard](https://drive.google.com/file/d/1IYjefuU3HrHzFxTppnEwHXnRVIH0j3XP/view?usp=sharing)
-- Presentation of findings and business recommendations (originally attached in Notion; not yet added as a GitHub download).
-
-*This project is documented as a case study. Dashboard and presentation files remain at their linked locations until downloadable source copies are added.*
+- [Three-page interactive Power BI dashboard (.pbix)](files/Coffee_Shop_Sales_Dashboard.pbix), also on [Google Drive](https://drive.google.com/file/d/1IYjefuU3HrHzFxTppnEwHXnRVIH0j3XP/view?usp=sharing)
+- [DAX measures](dax/measures.dax)
+- [Presentation of findings and business recommendations (PowerPoint)](files/Coffee_Shop_Sales_Presentation.pptx)

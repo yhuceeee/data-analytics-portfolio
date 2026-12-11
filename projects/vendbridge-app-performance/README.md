@@ -4,6 +4,16 @@
 **Tools:** Microsoft Excel (data cleaning), Tableau (calculated fields, parameters and interactive dashboards)  
 **Skills:** Data cleaning, KPI design, month-over-month analysis, dynamic measure selection and dashboard design.
 
+## Dashboard
+
+**User Acquisition Report (Overview)**
+
+![User Acquisition Report](images/user-acquisition-overview.png)
+
+**User Engagement Report**
+
+![User Engagement Report](images/user-engagement-report.png)
+
 ## Business Problem
 
 VendBridge is a fictional mobile app available on Android and iOS across five regions. The team needed a unified view of user acquisition, engagement and app stability to monitor monthly performance and identify issues such as rising crashes or uninstalls.
@@ -92,4 +102,7 @@ The same current-month, previous-month and MoM pattern was applied to sign-ups, 
 
 [Open the Tableau Public workbook — User Acquisition and User Engagement](https://public.tableau.com/views/VendBridgeTableauProject/Overview?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
-The cleaned Excel dataset was prepared before loading it into Tableau. The original Notion page also contained dashboard screenshots; those image files have not yet been copied into this repository.
+- [Download the Tableau workbook (.twbx)](files/VendBridge_Tableau_Project.twbx)
+- [Tableau calculated fields](tableau/calculated-fields.txt)
+
+The data was cleaned in Excel before loading it into Tableau.

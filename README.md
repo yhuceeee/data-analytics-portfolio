@@ -38,7 +38,7 @@ Across these projects, I follow a practical analytics workflow:
 
 ## Dashboards & Project Materials
 
-Some projects include interactive dashboards or presentation files hosted externally. Their links are provided in the individual project pages. SQL examples and analytical documentation are included in this repository where available.
+Each project folder includes dashboard screenshots or presentation slides, downloadable project files (SQL scripts, Power BI, Tableau and Excel workbooks, and PowerPoint presentations) and links to interactive versions where available.
 
 ## Contact
 

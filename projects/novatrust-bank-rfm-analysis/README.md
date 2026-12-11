@@ -147,6 +147,16 @@ The analysis identified **1,364 former student customers** receiving regular sal
 
 The output included account number, contact email, last salary date, months since last salary, salary count, average salary, salary range and segment tier.
 
+## Presentation Slides
+
+![Presentation slide 1](images/presentation-slide-1.png)
+
+![Presentation slide 2](images/presentation-slide-2.png)
+
+![Presentation slide 3](images/presentation-slide-3.png)
+
+![Presentation slide 4](images/presentation-slide-4.png)
+
 ## Recommendations
 
 - **Tier 1:** Prioritise premium products and services designed for working professionals.
@@ -157,9 +167,10 @@ The output included account number, contact email, last salary date, months sinc
 
 ## Deliverables
 
-- Data exploration and quality-check SQL.
-- RFM segmentation queries using CTEs.
-- Parameterised stored procedure.
+- [Data exploration and quality-check SQL](sql/01_data_exploration.sql)
+- [RFM segmentation queries using CTEs](sql/02_rfm_segmentation.sql)
+- [Parameterised stored procedure](sql/03_stored_procedure.sql)
+- [Selected query examples](sql/rfm-analysis-examples.sql)
 - [Presentation: customer segments and engagement strategies](https://docs.google.com/presentation/d/1Sdm_PXeKDQCBkjkWHJqXKkdm57ZrBBO3b2N37GF6EDI/edit?usp=sharing)
 
 *This is a fictional bank case study. The customer counts and analysis results are those documented in the project.*

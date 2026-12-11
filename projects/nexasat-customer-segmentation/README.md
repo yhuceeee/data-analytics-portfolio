@@ -157,7 +157,6 @@ $$ LANGUAGE plpgsql;
 
 ## Deliverables
 
-- SQL analysis covering data quality, EDA, CLV modelling and segmentation.
-- Presentation summary: 
-
-
+- [Full SQL script](sql/nexasat_analysis.sql) covering data quality, EDA, CLV modelling, segmentation and stored functions
+- [Selected query examples](sql/analysis-examples.sql)
+- [Presentation summary (PowerPoint)](files/NexaSat_Customer_Segmentation_Presentation.pptx)
