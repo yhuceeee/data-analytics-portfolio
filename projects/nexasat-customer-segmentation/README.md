@@ -158,9 +158,6 @@ $$ LANGUAGE plpgsql;
 ## Deliverables
 
 - SQL analysis covering data quality, EDA, CLV modelling and segmentation.
-- Reusable PL/pgSQL campaign-targeting function(s).
-- Presentation summary: source file was attached in the original Notion project and is not yet included as a GitHub download.
+- Presentation summary: 
 
-## Notes
 
-The project description and selected SQL examples have been migrated from the Notion portfolio. The complete original SQL script and presentation should be added when the source files are available for export.
