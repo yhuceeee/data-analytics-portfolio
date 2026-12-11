@@ -1,5 +1,4 @@
 VendBridge App Performance Dashboard
-Tableau calculated field examples transcribed from the Notion project.
 
 Current-month installs:
 IF [Month] = [Months Parameter] THEN [Total App Installs] END
